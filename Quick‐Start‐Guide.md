@@ -224,7 +224,7 @@ A: 30-day money-back guarantee if not satisfied.</p>
 > **⚡ AI-Powered Blog Automation That Actually Works**  
 > Transform trending topics into engaging blog posts automatically. No manual research, no writer's block, no publishing headaches.
 
-**📦 [[Get TrendHarvester Pro →](https://gumroad.com/l/your-product-link)](https://gumroad.com/l/your-product-link)**
+**📦 [[Get TrendHarvester Pro →](https://dougster87.gumroad.com/l/trendharvester-pro)](https://dougster87.gumroad.com/l/trendharvester-pro)**
 
 ---
 
@@ -435,7 +435,7 @@ Ready to publish!
 **Ready to automate your blog and scale your content?**
 
 ### 💳 Purchase Options:
-- **[[Gumroad →](https://gumroad.com/l/your-link)](https://gumroad.com/l/your-link)** 
+- **[[Gumroad →](https://dougster87.gumroad.com/l/trendharvester-pro)](https://dougster87.gumroad.com/l/trendharvester-pro)** 
 - **[[LemonSqueezy →](https://lemonsqueezy.com/your-link)](https://lemonsqueezy.com/your-link)**
 
 **Price: $97** (One-time payment, lifetime access)
@@ -470,7 +470,7 @@ A: 30-day money-back guarantee if not satisfied.
 - **Documentation:** See included user manual
 - **Setup Help:** Automated wizard included
 
-**⚡ [[Start Automating Your Blog Today →](https://gumroad.com/l/your-product-link)](https://gumroad.com/l/your-product-link)**
+**⚡ [[Start Automating Your Blog Today →](https://dougster87.gumroad.com/l/trendharvester-pro)](https://dougster87.gumroad.com/l/trendharvester-pro)**
 
 ---
 
