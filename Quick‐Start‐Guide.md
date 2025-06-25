@@ -211,7 +211,7 @@ A: 30-day money-back guarantee if not satisfied.</p>
 <hr>
 <h2>📞 Questions?</h2>
 <ul>
-<li><strong>Email:</strong> support@trendharvester.pro</li>
+<li><strong>Email:</strong> trendharvesterpro@gmail.com</li>
 <li><strong>Documentation:</strong> See included user manual</li>
 <li><strong>Setup Help:</strong> Automated wizard included</li>
 </ul>
@@ -436,7 +436,7 @@ Ready to publish!
 
 ### 💳 Purchase Options:
 - **[[Gumroad →](https://dougster87.gumroad.com/l/trendharvester-pro)](https://dougster87.gumroad.com/l/trendharvester-pro)** 
-- **[[LemonSqueezy →](https://lemonsqueezy.com/your-link)](https://lemonsqueezy.com/your-link)**
+- **[[LemonSqueezy →](https://trendharvester.lemonsqueezy.com/buy/ae24d920-f69c-44ec-b108-e7863c3e7876)](https://trendharvester.lemonsqueezy.com/buy/ae24d920-f69c-44ec-b108-e7863c3e7876)**
 
 **Price: $97** (One-time payment, lifetime access)
 
