@@ -466,7 +466,7 @@ A: 30-day money-back guarantee if not satisfied.
 
 ## 📞 Questions?
 
-- **Email:** support@trendharvester.pro
+- **Email:** trendharvesterpro@gmail.com
 - **Documentation:** See included user manual
 - **Setup Help:** Automated wizard included
 
